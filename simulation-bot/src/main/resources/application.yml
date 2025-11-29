@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: simulation-bot
+
+server:
+  port: 8084
+
+order-gateway:
+  url: http://localhost:8080/api/orders
